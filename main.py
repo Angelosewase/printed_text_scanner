@@ -14,8 +14,6 @@ from PyQt5.QtGui import QPixmap, QImage, QPainter, QColor, QPen
 from PyQt5.QtCore import Qt, QTimer, QRect
 
 
-import utils.transport
-import utils.session
 #############################################
 # LABEL WITH ROI SELECTION + ACCURATE SCALING
 #############################################
